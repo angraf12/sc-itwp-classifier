@@ -35,7 +35,7 @@ The protocol the classification was built on:
 1. Process each trial so that the C3D file contains the modelled ankle angles
    and ankle moments for both sides, and foot strike and foot off events for
    both sides (from force plates, automatic gait event detection or manual
-   marking). You need, for each side, two foot strikes of that foot with the
+   marking; in the SC-ITWp study, events were marked manually). You need, for each side, two foot strikes of that foot with the
    foot off and the opposite foot's foot off and foot strike between them.
 2. Run:
 

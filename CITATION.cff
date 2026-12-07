@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it and the SC-ITWp classification paper."
 title: "sc-itwp-classifier: rule-based SC-ITWp classification of persistent idiopathic toe walking"
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-07
 license: MIT
 repository-code: "https://github.com/angraf12/sc-itwp-classifier"

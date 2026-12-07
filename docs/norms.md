@@ -12,11 +12,23 @@ This repository includes the TD reference curves used to develop the rule set
 and to classify the SC-ITWp study cohort: `src/sc_itwp/data/shriners_td_all_ages.csv`,
 used automatically when `--norms` is not given.
 
-**Description:** `[to be added: number of children and limbs, age range, labs,
-model and protocol, from the Shriners Children's motion analysis engineers]`.
+**Description.** The Shriners Children's typically developing control dataset,
+collected at Shriners Children's Salt Lake City (12 Vicon Vantage cameras at
+100 Hz, four AMTI Optima force plates at 1200 Hz), Greenville (12 Vantage
+cameras at 120 Hz, two Optima plates at 1200 Hz) and Spokane (12 Vantage
+cameras at 100 Hz, four Optima plates at 1000 Hz) between 2014 and 2022, with
+the Shriners Children's Gait Model marker set and biomechanical model (Kruger
+et al., *Gait & Posture* 2024;110:84-109). 89 children aged 4 to 21 years (35
+boys, 54 girls) walked barefoot; three to five representative trials per limb
+were averaged into one curve per limb, and the mean and SD were taken across
+all 178 left and right limbs. The file holds only the sagittal ankle angle and
+moment curves the classifier uses.
 
-The study pooled the reference curves across ages. The original classification
-paper compared each child with age-matched typical data.
+The dataset is also used in three age brackets for clinical reports (4-7 years,
+n = 19; 8-12 years, n = 36; 13-21 years, n = 34), but the rule set was developed
+and the SC-ITWp study cohort classified with all ages pooled, as packaged here.
+The original classification paper compared each child with age-matched typical
+data.
 
 ## Recommendation: use your own lab's norms
 

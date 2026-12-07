@@ -55,7 +55,7 @@ The repository includes invented example data in which each level appears once:
 
 ```bash
 sc-itwp classify-csv --curves examples/synthetic/curves.csv --events examples/synthetic/events.csv \
-    --norms examples/synthetic/synthetic_norms.csv --out trials.csv --limb-out limbs.csv
+    --out trials.csv --limb-out limbs.csv
 ```
 
 `limbs.csv` should show levels 1, 2a, 2b, 3, 4a and 4b.
@@ -78,7 +78,8 @@ trials per side (an odd number avoids ties).
 
 Three of the tests compare a limb with the typical range (mean ± 2 SD of
 typically developing children). The Shriners Children's reference curves used
-to develop the rules are included and used by default. You can, and ideally
+to develop the rules (89 typically developing children, 178 limbs, ages 4 to
+21, all ages pooled) are included and used by default. You can, and ideally
 should, use reference curves from your own lab built with the same model and
 protocol: `sc-itwp build-norms` makes the file. See [docs/norms.md](docs/norms.md).
 

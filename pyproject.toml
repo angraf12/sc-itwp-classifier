@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sc-itwp-classifier"
-version = "1.0.0"
+version = "1.1.0"
 description = "Rule-based SC-ITWp classification of persistent idiopathic toe walking from ankle kinematics and kinetics"
 readme = "README.md"
 license = { file = "LICENSE" }

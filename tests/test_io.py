@@ -180,3 +180,14 @@ def test_sign_warning():
     for c in cycles:
         c.moment = -c.moment
     assert any("moment-sign" in w for w in cli._warn_conventions(cycles))
+
+
+def test_packaged_shriners_norms_are_the_default():
+    from importlib import resources
+    ref = resources.files("sc_itwp").joinpath("data", "shriners_td_all_ages.csv")
+    with resources.as_file(ref) as p:
+        norm = load_norms(p)
+    assert 1.1 < norm["DorsiPlanFlexMoment"][:, 0].max() < 1.3      # typical push-off peak
+    assert cli._norms(None)["DorsiPlanFlex"].shape == (101, 2)
+    rows = cli.classify_cycles(read_csv(EX / "curves.csv", EX / "events.csv"), cli._norms(None))
+    assert {(r["subject"], r["side"]): r["level"] for r in cli.limb_rows(rows)} == EXPECTED
