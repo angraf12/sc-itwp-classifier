@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sc-itwp-classifier"
+version = "1.0.0"
+description = "Rule-based SC-ITWp classification of persistent idiopathic toe walking from ankle kinematics and kinetics"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Adam Graf" }]
+dependencies = ["numpy>=1.21"]
+keywords = ["gait analysis", "idiopathic toe walking", "classification", "biomechanics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+c3d = ["ezc3d>=1.5"]
+test = ["pytest>=7", "ezc3d>=1.5"]
+
+[project.scripts]
+sc-itwp = "sc_itwp.cli:main"
+
+[project.urls]
+Repository = "https://github.com/angraf12/sc-itwp-classifier"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sc_itwp = ["data/*.csv"]

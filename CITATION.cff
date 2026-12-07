@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the SC-ITWp classification paper."
+title: "sc-itwp-classifier: rule-based SC-ITWp classification of persistent idiopathic toe walking"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/angraf12/sc-itwp-classifier"
+authors:
+  - family-names: Graf
+    given-names: Adam
+    affiliation: "Shriners Children's Chicago"
+  - family-names: Chafetz
+    given-names: Ross S.
+    affiliation: "Shriners Children's Philadelphia"
+  - family-names: Davids
+    given-names: Jon R.
+    affiliation: "Shriners Children's Northern California"
+references:
+  - type: article
+    title: "Reliability and utility of a novel classification scheme for gait deviations in children with persistent idiopathic toe walking"
+    authors:
+      - family-names: Childers
+        given-names: Sancy
+      - family-names: Brown
+        given-names: Sean
+      - family-names: Kephart
+        given-names: Don
+      - family-names: Bagley
+        given-names: Anita
+      - family-names: Kulkarni
+        given-names: Vedant A.
+      - family-names: Davids
+        given-names: Jon R.
+    journal: "Gait & Posture"
+    volume: 130
+    start: 110281
+    year: 2026
+    doi: "10.1016/j.gaitpost.2026.110281"
